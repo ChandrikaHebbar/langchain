@@ -6,7 +6,7 @@ from langchain.agents import create_agent
 from phoenix.otel import register
 from langchain_core.tools import tool
 
-query = "Is there any opening in Iron moutain in Bangalore region?"
+query = "Is there any opening in Google in Bangalore region?"
 PHOENIX_COLLECTOR_ENDPOINT='http://localhost:6006'
 
 
